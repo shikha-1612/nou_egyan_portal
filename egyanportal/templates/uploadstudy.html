@@ -1,0 +1,121 @@
+{% extends 'adminzone.html' %}
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block mainadmin %}
+
+   {% for i in messages %}
+   <div class="alert alert-success" role="alert">
+    {{i}}
+  </div>
+   {% endfor %}
+   <div class="row">
+    <div class="col-sm-12 my-2">
+      <h1 class="text-center fw-bold " style="color: darkred;"> Upload Study Material</h1>
+      <div style="height:4px; width:520px; background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -10px; margin-left:250px;"></div>  
+    </div>
+  </div>
+  <form action="{% url 'usmsave' %}" class="p-5" method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    <div class="row border bg-light p-5 mt-4">
+      <div class="col-md-6">
+        <p>Select Program *</p>
+        <select name="program" id="" class="form-control rounded-0 border-dark">
+          <option value="">------Select programs-----</option>
+          <option value="Dimploma">Dimploma </option>
+          <option value="BCA">BCA</option>
+          <option value="MCA">MCA</option>
+          <option value="B.Tech">B.Tech</option>
+          <option value="M.Tech">M.Tech</option>
+          <option value="Phd">Phd</option>
+        </select>
+        
+      </div>
+      <div class="col-md-6">
+        <p>Select Branch *</p>
+        <select name="Branch" id="" class="form-control rounded-0 border-dark">
+          <option value="">------Select branch-----</option>
+          <option value="CSE">CSE</option>
+          <option value="ME">ME</option>
+          <option value="CE">CE</option>
+          <option value="IT">IT</option>
+          <option value="EE">EE</option>
+          <option value="CA">CA</option>
+        </select>
+        
+      </div>
+      <div class="col-md-6 mt-4">
+        <p>Select Year *</p>
+        <select name="Year" id="" class="form-control rounded-0 border-dark">
+          <option value="" name="Year">------Select year-----</option>
+          <option value="1" name="Year">1</option>
+          <option value="2"  name="Year">2</option>
+          <option value="3"  name="Year">3</option>
+          <option value="4"  name="Year">4</option>
+        </select>
+        
+      </div>
+      <div class="col-md-6 mt-4">
+        <p>Enter Your Subject*</p>
+        <input type="text" name="subject" id="" class="form-control rounded-0 border-dark">
+        
+      </div>
+      <div class="col-md-6 mt-4">
+        <p>Enter File Name*</p>
+        <input type="text" name="file_name" id="" class="form-control rounded-0 border-dark">
+      </div>
+      <div class="col-md-6 mt-4">
+        <p>Upload file*</p>
+        <input type="file"  name="new_file" id="" class="form-control rounded-0 border-dark">
+      </div>
+      <div class="col-md-12 mt-5 p-3">
+        <input type="submit"  style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); border: 1px solid white; color: white;" class="btn w-100 rounded-0" >
+      </div>
+
+    </div>
+  </form>
+  <div class="row">
+    <div class="col-sm-12">
+      <table class="table border">
+        <thead class="text-center ">
+          <tr class="table-dark">
+            <th class="text-white fs-6" style="background-color:darkred;">Id</th>
+            <th class="text-white fs-6" style="background-color:darkred;">Programs</th>
+            <th class="text-white fs-6" style="background-color:darkred;">Branch</th>
+            <th class="text-white fs-6" style="background-color:darkred;">Year</th>
+            <th class="text-white fs-6"style="background-color:darkred;border: 1px solid darkred;">Subject</th>
+            <th class="text-white fs-6"style="background-color:darkred;border: 1px solid darkred;">File Name</th>
+            <th class="text-white fs-6" style="background-color:darkred">Upload file</th>
+            <th class="text-white fs-6"style=" background-color:darkred">Action</th>
+          </tr>
+        </thead>
+        <tbody >
+         
+          {% for i in STU %}
+          <tr>
+            <td class="text-center">{{i.id}}</td>
+            <td class="text-center">{{i.program}}</td>
+            <td class="text-center">{{i.Branch}}</td>
+            <td class="text-center">{{i.Year}}</td>
+            <td class="text-center">{{i.subject}}</td>
+            <td class="text-center">{{i.file_name}}</td>
+            <td class="text-center"><a href="{{i.new_file.url}}">Read More</a></td>
+            <td class="text-center"><a href="{% url 'deleteUsm' i.id %}"><i class="fa-solid fa-trash"></i></a></td>
+              </tr>
+          {% endfor %}
+          
+        </tbody> 
+      </table>
+    </div>
+  </div>
+
+
+  {% endblock %}
+</body>
+</html>

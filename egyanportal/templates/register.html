@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+{% extends 'layout.html' %}
+<html lang="en">
+{% load static %}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Registration{% endblock %}</title>
+</head>
+<body >
+{% block main %}
+<!--main Container-->
+<div class="row text-center">
+  <div class="col-sm-12 ab py-5 my-auto" style="background-image:linear-gradient(rgba(66, 62, 62, 0.5),rgba(66, 62, 62, 0.5)),url(../static/img/bg2.jpeg); background-repeat: no-repeat; background-size: cover;">
+  <p>
+    <h1 class="text-white" style="margin-top: 110px; margin-left: 50px;">REGISTRATION</h1>
+    <h6 style="margin-left: 52px; margin-top: 15px;" class="text-white">
+   <a href="" style="text-decoration: none;color:gold;" class="mb-5">Registration</a>&nbsp;/
+   <a href="" style="text-decoration: none;color: white;"class="mb-5">Home</a>
+    </h6>
+  </p>
+  
+  </div>
+</div>
+<div class="container p-4 m">
+  <div class="row">
+    <div class="col-sm-12">
+      
+      {% for mess in messages%}
+      <div class="alert alert-success" role="alert">
+       {{mess}}
+      </div>
+      {% endfor %} 
+    </div>
+  </div>
+</div>
+<div class="row  m-5 shadow" style="background-color: aliceblue;">
+  <form action="{% url 'save' %}" method="POST">
+  {% csrf_token %}
+    <div class="row text-white p-5" style="background:linear-gradient(rgba(0, 0, 0, 0.3),rgba(0,0,0, 0.3)); background-repeat: no-repeat ; background-size: cover; border-radius: 40px;" >
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Enrollment Number<span style="color: red;"> *</span></h6>
+      <input type="text" name="enrollment" id="" class="form-control text-white" placeholder="Enrollment Number" required   style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Name<span style="color: red;"> *</span></h6>
+      <input type="text" name="name" id="" class="form-control " placeholder="Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+  <div class="col-md-6 mt-3">
+    <h6>Enter Your Father's Name<span style="color: red;"> *</span></h6>
+    <input type="text" name="fname" id="" class="form-control  " placeholder="Father's Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+  </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Mother's Name<span style="color: red;"> *</span></h6>
+      <input type="text" name="mname" id="" class="form-control text-white" placeholder="Mother's Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 mt-3" style="margin-top: 40px;">
+      <h6>Select Gender<span style="color: red;"> *</span></h6>
+     Male &nbsp;<input type="radio" name="gender" id="" value="Male" required>
+     &nbsp;&nbsp;Female &nbsp;<input type="radio" name="gender" value="Fmale" id="" required>
+     &nbsp;&nbsp;Other&nbsp;<input type="radio" name="gender" value="other" id="" required>
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Address<span style="color: red;"> *</span></h6>
+     <textarea name="address" id="" cols="65" rows="2" class="form-control " placeholder="Address" style="background-color: transparent; border:1px dashed white; border-radius: 50px;"></textarea>
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Course<span style="color: red;"> *</span></h6>
+      <input type="text" name="course" id="" class="form-control  " placeholder="Course Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Year<span style="color: red;"> *</span></h6>
+    <input type="text" name="year" id="" class="form-control " placeholder="Year" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Branch<span style="color: red;"> *</span></h6>
+      <input type="text" name="branch" id="" class="form-control"   placeholder="Branch Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Contact Number<span style="color: red;"> *</span></h6>
+      <input type="number" name="mobile" id="" class="form-control " placeholder=" Contact Number" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Email Address<span style="color: red;"> *</span></h6>
+      <input type="email" name="email" id="" class="form-control  " placeholder="Email Id " required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Password<span style="color: red;"> *</span></h6>
+      <input type="password" name="password" id="" class="form-control  " placeholder="Password" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+    <div class="col-md-6 my-5 " style="margin-left: 270px; margin-top: 20px;">
+      <center>
+        <input type="submit" class="btn w-100 mx-auto"  style="background-color:darkred; color: white;">
+      </center>
+    
+    </div>
+   </div>
+   
+  </form>
+</div>
+<!--main Conatiner-->
+{% endblock %}
+</body>
+</html>

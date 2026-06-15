@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+{% extends 'studentlayout.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lectures</title>
+</head>
+<body>
+  {% block student %}
+  <h1 class="text-center mt-3">Lectures</h1>
+<div class="row m-3 text-center">
+<div class="col-md-12">
+  <table class="table border" style="background-color: white;">
+    <thead class="text-center " style=" background-color: darkred; color: white;">
+      <tr>
+        <th class="text-white fs-6">Id</th>
+        <th class="text-white fs-6">Programs</th>
+        <th class="text-white fs-6">Branch</th>
+        <th class="text-white fs-6">Year</th>
+        <th class="text-white fs-6">Subject</th>
+        <th class="text-white fs-6">File Name</th>
+        <th class="text-white fs-6">Upload file</th>
+        
+      </tr>
+    </thead>
+    <tbody >
+     
+      {% for i in Lecture %}
+      <tr >
+        <td class="text-center">{{i.id}}</td>
+        <td class="text-center">{{i.program}}</td>
+        <td class="text-center">{{i.Branch}}</td>
+        <td class="text-center">{{i.Year}}</td>
+        <td class="text-center">{{i.subject}}</td>
+        <td class="text-center">{{i.file_name}}</td>
+        <td class="text-center"><a href="{{i.link}}" target="_blank">View More</a></td>
+          </tr>
+      {% endfor %}
+      
+    </tbody> 
+  </table>
+  <br><br><br><br><br><br><br><br><br><br><br><br><br>
+</div>
+
+</div>
+
+{% endblock %}
+</body>
+</html>

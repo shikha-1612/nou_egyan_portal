@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+{% extends 'layout.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Home{% endblock %}</title>
+</head>
+<body>
+  {% block main %}
+ 
+   <!--slider start-->
+ <div class="row p-0">
+  <div class="col-md-12 p-0">
+    <img src="{% static 'img/pic4.jpg' %}" alt="" class="" style="height: 450px; width: 1349px;" >
+  </div>
+ </div>
+   <!--slider end-->
+ <div class="row my-2" style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold);">
+<div class="col-sm-12 ">
+  <marquee behavior="" direction="slide" onmouseover="stop()" onmouseout="start()" scrollamount="10">
+  <div class="w-20 h-30 m-2 py-2 px-5 text-light  text-center" style="background-color: rgba(26, 24, 24, 0.8); float: left;">
+  The portal is easy to access & highly user <br>
+    friendly for the students & study centres.
+  </div>
+  <div class="w-20 h-30 m-2 py-2 px-5 text-light  text-center" style="background-color: rgba(26, 24, 24, 0.8); float: left;">
+  The portal is fully secured and accessible <br>
+        24 x 7 to its authorised users.</div>
+  <div class="w-20 h-30 m-2 py-2 px-5 text-light  text-center" style="background-color: rgba(26, 24, 24, 0.8);float: left;">
+  
+    The portal is easy to access & highly user <br>
+friendly for the students & study centres.
+  <div>
+  </marquee>
+</div>
+ </div>
+ <!----description--->
+ <div class="row d-flex">
+  <div class="col-md-12 mt-3 d-flex">
+    <div class="col-md-5 mt-5  mx-auto">
+      <p class="d-flex text-muted text-uppercase " style="font-size:15px;">Description</p> 
+        <div style="height:4px; width: 280px;  background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -29px; margin-left:110px;"></div>
+      
+      <span style="font-family:'Franklin Gothic Medium'; font-size: 35px; margin-top:-50px;" class="fw-bold">About
+        &nbsp;<span style="color: darkred; font-weight: bolder; font-size: 35px;">NOU e-Gyan Portal</span></span>
+        <p style="font-size: 16px;" class=" mt-4" >
+          Nalanda Open University welcomes all our students, faculties & study centres to the very new & innovative online study portal NOU e-Gyan. The portal is a unique initiative by Hon'ble Vice-Chancellor Prof. (Dr.) K C Sinha, which aims at providing online study material to the students of NOU.</p>
+        <p style="font-size: 16px;" class=" mt-4">The portal is accessible from any hook and corner of the world if the system allows the permission to its users. It is also fully secured and accessible 24 x 7 to its authorised users. It will resolve the academic issues such as E-content Distribution, Delivery, Tracking, Assessment, Progress Monitoring & Controlling of all stakeholders of the system i.e. students, teachers, study centre administrators as well as Nalanda Open University Admins when they are at a distance.</p>
+    </div>
+    <div class="col-md-5 p-5 mt-3">
+      <img src="{% static 'img/nalanda.png' %}" alt="" class="w-100" style="height: 350px; width: 500px;">
+      <div style="margin-top:-280px" class="text-center"><iframe width="360" height="200" src="https://www.youtube.com/embed/jVl8uLz8f9w?si=rGPH6LVShteaj0Kq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <br><br> <br><br><br> <br><br><br>        </div>
+    </div>
+  </div>
+ <!----description--->
+<!-----userportal---->
+<div class="row">
+  <div class="col-sm-12" style="background: linear-gradient(rgba(95, 94, 94, 0.2),rgba(95, 94, 94, 0.2)),url(../static/img/bg2.jpeg);background-repeat: no-repeat; background-size: cover;position:static;">
+    <div class="col-sm-10 mx-auto p-5" >
+      <h4 class="fw-bold text-muted" style="font-size: 30px;">Portal
+        <div style="height:3px; width: 250px;  background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -19px; margin-left:110px;"></div></h4>
+        <span style="font-family:'Franklin Gothic Medium'; font-size: 39px; margin-top:-50px;" class="fw-bold">User
+          &nbsp;<span style="color: darkred; font-weight: bolder; font-size:39px;" class="abc">OF THE PORTAL</span></span>
+          <div class="col-sm-8 d-flex mt-5">
+            <div class="b3 p-3  mx-4" style=" width: 330px; background-color: transparent; border-radius:10px;box-shadow: 2px 2px 15px white;">
+              <div class="card  me-5" style="width: 18rem;height: 300px;">
+  <div class="card-body">
+    <div style="margin-top: -25px;">
+      <span style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); border:1px solid white; padding:10px;font-size:20px; border-radius: 100%; margin-left: 110px;">
+        <i class="fa-solid fa-lock fa-fade px-1" style="color: #fafafa;"></i></span>
+    </div>
+    <p class="card-text text-center mt-5">The university admin can login to monitor the portal, provide access to authorised stake holders & upload study material.</p>
+    <center>
+      <a href="#" class="btn mt-4" style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); color:white; border:1px solid white;  ">University Admin</a>
+    </center>
+  </div>
+</div></div>
+            <div class="b3 p-3  mx-4" style=" width: 330px; background-color: transparent; border-radius:10px;box-shadow: 2px 2px 15px white;">
+              <div class="card  me-5" style="width: 18rem;height: 300px;">
+  <div class="card-body">
+    <div style="margin-top: -25px;">
+      <span style=" background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); border:2px solid white; padding:10px;font-size:20px; border-radius: 100%; margin-left: 110px;">
+        <i class="fa-solid  fa-book fa-fade px-1" style="color: #fcfcfd;"></i></span>
+    </div>
+    <p class="card-text text-center mt-5">
+      The study centres authorised personnel can login to track students progress, enroll students, schedule assignments & generate reports.</p>
+    <center>
+      <a href="#" class="btn" style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); color: white;border: 1px solid white; ">Study Centre</a>
+    </center>
+  </div>
+</div></div>
+            <div class="b3 p-3  mx-4" style=" width: 330px; background-color: transparent; border-radius:10px;box-shadow: 2px 2px 15px white;">
+              <div class="card  me-5" style="width: 18rem; height: 300px;">
+  <div class="card-body" >
+    <div style="margin-top: -25px;">
+      <span style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); border:2px solid white; padding:10px;font-size:20px; border-radius: 100%; margin-left: 110px;">
+        <i class="fa-solid fa-people-group fa-fade " style="color: #fafafa;"></i></span>
+    </div>
+    <p class="card-text text-center mt-5">
+      The university enrolled students can login to view the notification by university, access the e-contents, give assignments & track thier progress report.</p>
+    <center>
+      <a href="#" class="btn" style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); color: white; border: 1px solid white;">NOC Students</a>
+    </center>
+  </div>
+</div></div>
+ 
+
+
+
+          </div>
+      </div>
+  </div>
+</div>
+<!-----userportal---->
+<!-----serviceportal---->
+<div class="row">
+  <div class="col-sm-12" style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),#ffd700); " >
+    <div class="col-sm-10 mx-auto p-5 my-5 shadow" style="background-color: white; border-radius: 50px;" >
+      <h4 class="fw-bold text-muted" style="font-size: 30px;">Features
+        <div style="height:4px; width: 165px;background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -19px; margin-left:156px;"></div></h4>
+        <span style="font-family:'Franklin Gothic Medium'; font-size: 39px; margin-top:-50px;" class="fw-bold">Student
+          &nbsp;<span style="color: darkred; font-weight: bolder; font-size:39px;">SERVICES</span></span>
+          <div class="col-sm-10 d-flex mt-4">
+            <div class="col-sm-5">
+              <img src="{% static 'img/graph.jpeg' %}" alt="" class="my-5 mx-auto p-3" style="height: 500px; width:500px; border-radius: 20%;">
+            </div>
+            <div class="col-sm-5"  style="margin-left: 200px;">
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/login.jpeg' %}" alt="" class="w-25" style="padding: 10px;">Login</a><br>
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/Dashboard .jpeg' %}" alt="" class="w-25" style="padding: 10px;">Dashborad</a><br>
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/m.jpg' %}" alt="" class="w-25" style="padding: 10px;">Self Learning Material (SLM)</a><br>
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/ebook.jpeg' %}" alt="" class="w-25" style="padding: 10px;">e-Books</a> <br>
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/assessment.jpeg' %}" alt="" class="w-25" style="padding: 10px;">Self-Assessment Tools</a><br>
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/perfomance.jpeg' %}" alt="" class="w-25" style="padding: 10px;">Performance</a><br>
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/feedback.jpeg' %}" alt="" class="w-25" style="padding: 10px;">Feedback</a><br>
+              <a href="" style="text-decoration: none; color: darkred; font-size: 18px;" ><img src="{% static 'img/course-catlog.jpg' %}" alt="" class="w-25" style="padding: 10px;">Courses-Catalogue</a><br>
+           </div>
+           
+          </div> 
+          
+          </div>
+</div></div>
+<!-----servicesportal---->
+ <!----Adminstrative----->
+<div class="row">
+  <div class="col-sm-12 " style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); ">
+    <div class="col-sm-10 p-5 my-5 mx-auto shadow bg-white" style="  border-radius: 50px;">
+      <h4 class="fw-bold text-muted" style="font-size: 30px;"> Our Mentors
+        <div style="height:4px; width: 220px;background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -19px; margin-left:200px;"></div></h4>
+        <span style="font-family:'Franklin Gothic Medium'; font-size: 39px; margin-top:-50px;" class="fw-bold"> ADMINISTRATIVE 
+          &nbsp;<span style="color: darkred; font-weight: bolder; font-size:39px;">SETUP</span></span>
+          <div class="col-sm-10  p-4 d-flex mx-auto" style="background-color: transparent;">
+            <div class="card mx-2" style="height: 250px; width: 900px;" >
+              <img src="{% static 'img/vc.jpg' %}" class="card-img-top w-75 p-2" alt="..." style="border: 1px double darkred; border-radius:100% ; margin-top:20px ; margin-left: 30px;">
+              <p class="card-text mt-4 mx-auto fw-bold" style="color: darkred;font-size: 13px;">Prof. (Dr.) K. C. Sinha</p>
+              <p class="card-text mx-auto " style="margin-top: -18px; font-size: 12px;"> VICE CHANCELLOR</p>
+            </div>
+            <div class="card mx-2" style="height: 250px; width: 900px;" >
+              <img src="{% static 'img/pvc.jpg' %}" class="card-img-top w-75 p-2" alt="..." style="border: 1px double darkred; border-radius:100% ; margin-top:20px ; margin-left: 30px;">
+              <p class="card-text mt-4 mx-auto fw-bold" style="color: darkred; font-size: 13px;"> Prof. (Dr.) Sanjoy Kumar</p>
+              <p class="card-text mx-auto " style="margin-top: -18px; font-size: 12px;">  PRO VICE CHANCELLOR</p>
+            </div>
+            
+            
+            <div class="card mx-2" style="height: 250px; width: 900px;" >
+              <img src="{% static 'img/registrar1.jpeg' %}" class="card-img-top w-75 p-2" alt="..." style="border: 1px double darkred; border-radius:100% ; margin-top:20px ; margin-left: 30px;">
+              <p class="card-text mt-4 mx-auto fw-bold" style="color: darkred;font-size: 13px;" >Dr. Md. Habibur Rahman</p>
+              <p class="card-text mx-auto " style="margin-top: -18px;font-size: 12px;">  REGISTRAR</p>
+            </div>
+            <div class="card mx-2" style="height: 250px; width: 900px;" >
+              <img src="{% static 'img/examreg.jpg' %}" class="card-img-top w-75 p-2" alt="..." style="border: 1px double darkred; border-radius:100% ; margin-top:20px ; margin-left: 30px;">
+              <p class="card-text mt-4 mx-auto fw-bold" style="color: darkred;font-size: 13px;"> Dr. Neelam Kumari</p>
+              <p class="card-text mx-auto " style="margin-top: -18px; font-size: 12px;">  REGISTRAR (Exam)</p>
+            </div>
+          </div>
+        </div>
+  </div>
+</div> 
+<!----Adminstrative----->
+<!----Our Courses----->
+<div class="row">
+  <div class="col-sm-10 mx-auto ">
+    <div class="col-sm-12 my-5  mx-auto" style=" margin-left: 400px;">
+      <p class="mt-5 ps-3">
+        <h4 class="fw-bold text-muted" style="font-size: 25px;"> COURSES
+          <div style="height:4px; width: 135px;background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -19px; margin-left:125px;"></div></h4>
+          <span style="font-family:'Franklin Gothic Medium'; font-size: 39px; margin-top:-50px;" class="fw-bold">OUR 
+            &nbsp;<span style="color: darkred; font-weight: bolder; font-size:39px;">COURSES</span></span>
+      </p>
+    
+    <div class="card px-3 mx-4 shadow-lg " style="width: 18rem; border: 1px solid white;float: left;">
+      <img src="{% static 'img/bba.jpeg' %}" class="card-img-top mt-1" alt="...">
+      <div class="card-body">
+        <p class="card-text fw-bold text-center fs-6">Bachelor in Business Administration (BBA)</p>
+        <p class="text-center"><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i></p>
+      </div>
+    </div>
+    <div class="card px-3 mx-4 shadow-lg " style="width: 18rem; border: 1px solid white;float: left;">
+      <img src="{% static 'img/bca.jpeg' %}" class="card-img-top mt-1" alt="...">
+      <div class="card-body">
+        <p class="card-text fw-bold text-center fs-6">Bachelor in Computer Application (BCA)</p>
+        <p class="text-center"><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i></p>
+      </div>
+    </div>
+    <div class="card px-3 mx-4 shadow-lg" style="width: 18rem; border: 1px solid white;float: left;">
+      <img src="{% static 'img/cid.jpeg' %}" class="card-img-top mt-1" alt="...">
+      <div class="card-body">
+        <p class="card-text fw-bold text-center fs-6">Certification in Interior Decoration (C.I.D)</p>
+        <p class="text-center"><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i><i class="fa-solid fa-star" style=" color: gold;"></i></p>
+      </div>
+  
+   
+   </div>
+  </div>
+</div>
+</div>
+
+<!----Our Courses----->
+<!--Link-->
+<div class="row my-5">
+  <div class="col-sm-12 my-3" style=" background-color:whitesmoke;"> 
+    <p class="mt-5 ps-3">
+      <h4 class="fw-bold text-muted" style="font-size: 25px;">LINK
+        <div style="height:4px; width: 150px;background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -19px; margin-left:60px;"></div></h4>
+        <span style="font-family:'Franklin Gothic Medium'; font-size: 39px; margin-top:-50px;" class="fw-bold">QUICK
+          &nbsp;<span style="color: darkred; font-weight: bolder; font-size:39px;">LINK</span></span>
+    </p>
+    <div class="card mb-3 mx-3 shadow-lg"style="max-width: 400px; float:left;border: 1px solid white; height:120px;">
+      <div class="row  mt-2">
+        
+        <div class="col-sm-4 text-center">
+          <img src="{% static 'img/lg.jpeg' %}" class="img-fluid rounded-start w-75 p-2 mx-auto text-center" alt="...">
+        </div>
+        <div class="col-sm-8">
+          <div class="card-body">
+            <h5 class="card-title text-center fw-bold" style=" color: darkred;">NOU</h5>
+            <p class="card-text text-center">Nalanda Open University</p>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3 mx-3 shadow-lg" style="max-width: 400px;float:left;border: 1px solid white; ">
+      <div class="row  mt-2">
+        
+        <div class="col-sm-4 text-center">
+          <img src="{% static 'img/logo2 (1).png' %}" class="img-fluid rounded-start w-75 p-2 mx-auto text-center" alt="...">
+        </div>
+        <div class="col-sm-8">
+          <div class="card-body">
+            <h5 class="card-title text-center fw-bold" style=" color: darkred;">STD</h5>
+            <p class="card-text text-center">Science & Technology Department</p>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3 mx-3 shadow-lg" style="max-width: 400px; float:left; border: 1px solid white;">
+      <div class="row  mt-2">
+        
+        <div class="col-sm-4 text-center">
+          <img src="{% static 'img/logo3.png' %}" class="img-fluid rounded-start w-75 p-2 mx-auto text-center" alt="...">
+        </div>
+        <div class="col-sm-8">
+          <div class="card-body">
+            <h5 class="card-title text-center" style=" color: darkred;">UGC</h5>
+            <p class="card-text text-center">University Grants Commission</p>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+   
+  </div>
+</div>
+<!--Link-->
+<!--videos-->
+<div class="row" style=" background-color: whitesmoke;">
+  <div class="col-sm-12 p-5" style="background-image:url(../static/img/bg1.jpeg); background-repeat: no-repeat;background-size: cover;">
+    <h4 class="fw-bold  mt-4" style="font-size: 20px; color: lightgray;">How to use
+      <div style="height:2px; width:220px;background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -19px; margin-left:200px;"></div></h4>
+      <span style="font-family:'Franklin Gothic Medium'; font-size: 39px; margin-top:-50px; color: white;" class="fw-bold">NOU e-Gyan Portal Tutorial Videos
+        &nbsp;<p class="mx-auto" style="color:white; font-weight: bolder; font-size:20px;">For any queries regarding the access into the Portal, the users can
+           watch the tutorial videos provided or feel free to communicate their issues via the given contact helpline number or helpline email ID.</p></span>
+        <div style="float: left; margin-right: 50px; margin-top: 40px; border: 3px solid darkred;padding:5px; box-shadow: 2px 2px 10px 5px white;">
+          <iframe width="560" height="315"  src="https://www.youtube.com/embed/Sh9VxOBoYbk?si=KAfBAkTx6gZNUdp7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div style="float: left; margin-right: 50px; margin-top: 40px; border: 3px solid darkred;padding:5px; box-shadow: 2px 2px 10px 5px white;"> 
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/cEaTY8EfdRs?si=JUJnlOKBxNSRf6cE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </div>
+</div>
+
+<!--videos-->
+
+  {% endblock %}
+</body>
+</html>

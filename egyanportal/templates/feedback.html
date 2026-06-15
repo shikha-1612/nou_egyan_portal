@@ -1,0 +1,59 @@
+{% extends 'studentlayout.html' %}
+{% load static %}
+
+{% block student %}
+<div class="container py-4">
+  <h1 class="text-center mt-3" style="color: darkred;">Submit Your Feedback</h1>
+
+  {% for i in messages %}
+    <div class="alert alert-success" role="alert">{{ i }}</div>
+  {% endfor %}
+
+  <div class="row justify-content-center mt-4">
+    <div class="col-12 col-md-8">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          {% if F %}
+            {% with i=F.0 %}
+              <form action="{% url 'feedsave' i.id %}" method="POST">
+                {% csrf_token %}
+                <div class="mb-3">
+                  <label for="subject" class="form-label">Enter Your Subject*</label>
+                  <input type="text" name="subject" id="subject" placeholder="Enter Your Subject" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="feed" class="form-label">Feedback*</label>
+                  <textarea name="feed" id="feed" class="form-control" rows="5" placeholder="Write your Feedback" required></textarea>
+                </div>
+
+                <div class="d-flex justify-content-center">
+                  <button type="submit" class="btn shadow-sm" style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); color: white; min-width:120px;">Submit</button>
+                </div>
+              </form>
+            {% endwith %}
+          {% else %}
+            <form action="#" method="POST">
+              {% csrf_token %}
+              <div class="mb-3">
+                <label for="subject" class="form-label">Enter Your Subject*</label>
+                <input type="text" name="subject" id="subject" placeholder="Enter Your Subject" class="form-control" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="feed" class="form-label">Feedback*</label>
+                <textarea name="feed" id="feed" class="form-control" rows="5" placeholder="Write your Feedback" required></textarea>
+              </div>
+
+              <div class="d-flex justify-content-center">
+                <button type="submit" class="btn shadow-sm" style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); color: white; min-width:120px;" disabled>Submit</button>
+              </div>
+            </form>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

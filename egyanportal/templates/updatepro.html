@@ -1,0 +1,83 @@
+{% extends 'studentlayout.html' %}
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block student %}
+  <div class="row  m-5 shadow">
+    <form action="{% url 'upsave' %}" method="POST" enctype="multipart/form-data">
+      {% csrf_token %}
+    <div class="row text-white p-5" style="background:linear-gradient(rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.4)),url(../static/img/bg3.jfif); background-repeat: no-repeat ; background-size: cover; border-radius: 40px;" >
+      <div class="col-md-6 mt-3 ">
+        <h6 class="text-white">Enter Your Enrollment Number<span style="color: red;"> *</span></h6>
+        <input type="text" name="enrollment" value="{{ue.enrollment}}" id="" class="form-control text-white" placeholder="Enrollment Number" required   style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6 class="text-white">Enter Your Name<span style="color: red;"> *</span></h6>
+        <input type="text" name="name" value="{{ue.name}}" id="" class="form-control text-white" placeholder="Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+    <div class="col-md-6 mt-3">
+      <h6 class="text-white">Enter Your Father's Name<span style="color: red;"> *</span></h6>
+      <input type="text" name="fname" value="{{ue.fname}}" id="" class="form-control text-white" placeholder="Father's Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+      <div class="col-md-6 mt-3">
+        <h6 class="text-white">Enter Your Mother's Name<span style="color: red;"> *</span></h6>
+        <input type="text" name="mname" value="{{ue.mname}}" id="" class="form-control text-white" placeholder="Mother's Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3" style="margin-top: 40px;">
+        <h6 class="text-white"> Select Gender<span style="color: red;"> *</span></h6>
+       Male &nbsp;<input type="radio" name="gender" value="{{ue.gender}}" id="" required>
+       &nbsp;&nbsp;Female &nbsp;<input type="radio" name="gender" value="{{ue.gender}}" id="" required>
+       &nbsp;&nbsp;Other&nbsp;<input type="radio" name="gender" value="{{ue.gender}}" id="" required>
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6 class="text-white">Enter Your Address<span style="color: red;"> *</span></h6>
+       <textarea name="address" cols="65" rows="2" class="form-control text-white" placeholder="Address" style="background-color: transparent; border:1px dashed white; border-radius: 50px;">{{ue.address}}</textarea>
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6 class="text-white">Enter Your Course<span style="color: red;"> *</span></h6>
+        <input type="text" name="course"  value="{{ue.course}}" class="form-control text-white" placeholder="Course Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6 class="text-white">Enter Your Year<span style="color: red;"> *</span></h6>
+      <input type="text" name= "year" value="{{ue.year}}" class="form-control text-white"  placeholder="Year" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6 class="text-white">Enter Your Branch<span style="color: red;"> *</span></h6>
+        <input type="text" name="branch" value="{{ue.branch}}" class="form-control text-white"   placeholder="Branch Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6 class="text-white">Enter Your Contact Number<span style="color: red;"> *</span></h6>
+        <input type="number" name="mobile" value="{{ue.mobile}}" class="form-control text-white " placeholder=" Contact Number" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Email Address<span style="color: red;"> *</span></h6>
+        <input type="email" name="email" value="{{ue.email}}" class="form-control text-white" placeholder="Email Id " readonly  required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Password<span style="color: red;"> *</span></h6>
+        <input type="password" name="password" value="{{ue.password}}" class="form-control text-white  " placeholder="Password" readonly required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-12">
+        <h6>Upload File<span style="color: red;"> *</span></h6>
+        <input type="file" name="New_file" value="{{ue.New_file}}" class="form-control text-white" placeholder="Password" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+   
+      </div>
+      <div class="col-md-12 my-5 ">
+        <center>
+          <input type="submit" class="btn mx-auto w-100 rounded-0"  style="background-color:darkred; color: white;">
+        </center>
+      
+      </div>
+     </div>
+     
+    </form>
+  </div>
+  {% endblock %}
+</body>
+</html>

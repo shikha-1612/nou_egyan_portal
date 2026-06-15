@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+{% extends 'adminzone.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block mainadmin %}
+  <div class="row">
+    <div class="col-sm-12 my-2">
+      <h1 class="text-center fw-bold " style="color: darkred;">View Enquires</h1>
+      <div style="height:4px; width:520px; background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -10px; margin-left:250px;"></div>  
+    </div>
+  </div>
+  <div class="row m-3 text-center">
+    <div class="col-md-12">
+    <table class="table border">
+      <thead class="text-center ">
+        <tr >
+          <th class="fs-6" style="background-color: darkred; color:white">#</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Name</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Contact No</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Email</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Enquiry</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Posted Date</th>
+        </tr>
+      </thead>
+      <tbody>
+       {% for i in EE %}
+       <tr>
+        <td>{{i.id}}</td>
+        <td>{{i.name}}</td>
+        <td>{{i.contact_no}}</td>
+        <td>{{i.email}}</td>
+        <td>{{i.enquire}}</td>
+        <td>{{i.Enqdate}}</td>
+        <td></td>
+       </tr>
+       {% endfor %}
+      </tbody> 
+    </table>
+    </div>
+    
+    </div>
+
+{% endblock %}
+</body>
+</html>

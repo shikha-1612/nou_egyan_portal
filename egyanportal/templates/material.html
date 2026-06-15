@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+{% extends 'studentlayout.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block student %}
+  <h1 class="text-center mt-3" style="color: darkred;">View Study Material</h1>
+<div class="row m-3 text-center">
+<div class="col-md-12">
+<table class="table border">
+  <thead class=" " style=" background-color: darkred; color: white;">
+    <tr class=" text-center">
+     
+        <th class="text-white text-center fs-6">Id</th>
+        <th class="text-white text-center fs-6">Programs</th>
+        <th class="text-white text-center fs-6">Branch</th>
+        <th class="text-white text-center fs-6">Year</th>
+        <th class="text-white text-center fs-6">Subject</th>
+        <th class="text-white text-center fs-6">File Name</th>
+        <th class="text-white text-center fs-6">Upload file</th>
+   
+    </tr>
+    
+  </thead>
+  <tbody >
+   
+    {% for i in Papa %}
+    <tr >
+      <td class="text-center">{{i.id}}</td>
+      <td class="text-center">{{i.program}}</td>
+      <td class="text-center">{{i.Branch}}</td>
+      <td class="text-center">{{i.Year}}</td>
+      <td class="text-center">{{i.subject}}</td>
+      <td class="text-center">{{i.file_name}}</td>
+      <td class="text-center"><a href="{{i.new_file.url}}">Read More</a></td>
+      
+        </tr>
+    {% endfor %}
+    
+  </tbody> 
+</table>
+</div>
+
+</div>
+<br>
+<br><br> <br>
+<br>
+<br><br> <br><br>
+<br><br> <br>
+
+{% endblock %}
+</body>
+</html>

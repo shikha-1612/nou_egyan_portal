@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+{% extends 'adminzone.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block mainadmin %}
+  <div class="row">
+    <div class="col-sm-12 my-2">
+      <h1 class="text-center fw-bold " style="color: darkred;">View Feedbacks</h1>
+      <div style="height:4px; width:520px; background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -10px; margin-left:250px;"></div>  
+    </div>
+  </div>
+  <div class="row m-3 text-center">
+    <div class="col-md-12">
+    <table class="table border">
+      <thead class="text-center ">
+        <tr >
+          <th class="fs-6" style="background-color: darkred; color:white">#</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Name</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Programs</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Branch</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Mobile</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Email</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Subjects</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Feedback text</th>
+          <th class="fs-6" style="background-color: darkred; color:white">Posted Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for i in ff %}
+        <tr class="text-center">
+          <td class="text-center">{{i.id}}</td>
+          <td class="text-center">{{i.name}}</td>
+          <td class="text-center">{{i.program}}</td>
+          <td class="text-center">{{i.branch}}</td>
+          <td class="text-center">{{i.contact_no}}</td>
+          <td class="text-center">{{i.email}}</td>
+          <td class="text-center">{{i.subject}}</td>
+          <td class="text-center">{{i.feed}}</td>
+          <td class="text-center">{{i.reqdate}}</td>
+        </tr>
+        {% endfor %}
+      </tbody> 
+    </table>
+    </div>
+    
+    </div>
+
+{% endblock %}
+</body>
+</html>

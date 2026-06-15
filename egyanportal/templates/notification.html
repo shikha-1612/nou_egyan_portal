@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+{% extends 'adminzone.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block mainadmin %}
+  <div class="row">
+    <div class="col-sm-12 my-2">
+      <h1 class="text-center fw-bold " style="color: darkred;"> Add Notifications</h1>
+      <div style="height:4px; width:520px; background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-top: -10px; margin-left:250px;"></div>  
+    </div>
+  </div>
+   <div class="row">
+    <div class="col-md-12">
+      <div class="col-md-10 mx-auto p-3">
+        <form action="{% url 'notisave' %}" method="POST">
+          {% csrf_token %}
+          <div class="col-md-12 d-flex p-5 mx-auto my-5" style="background-color: darkred;">
+            <div class="col-md-12">
+              <input type="text" placeholder="Add text" class="w-100 form-control" name="notim">
+              <div class="col-md-5 text-end mx-auto mt-5 pb-0">
+                <input type="submit" value="Add Notifications" class="btn bg-light w-50  mb-3" style="margin-top:-10px;">
+              </div>
+            </div>
+          </div>
+          
+        </form>
+       
+      </div>
+    </div>
+   </div>
+{% endblock %}
+</body>
+</html>

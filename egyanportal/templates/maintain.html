@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title> {% block title %}Maintenance Page{% endblock %}</title>
+ <link rel="stylesheet" href="../static/css/bootstrap.css">
+</head>
+<body>
+{% block main %} 
+ 
+<div class="container-fluid" >
+  <div class="row " style="  background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold);" >
+    <div class="col-12 my-auto" >
+      <div class="col-11 mx-auto  my-5 p-5 " style=" border-radius: 50px; background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); margin-bottom: 100px;">
+            <p><img src="../static/img/main.jpeg" alt="" style="border-radius: 50px; margin-left: 220px  ; margin-bottom: 8%;" class="mt-5 text-center" >
+            
+            </p>
+      
+      </div>
+    </div>
+  </div>
+ </div>
+
+{% endblock %}
+</body>
+</html>

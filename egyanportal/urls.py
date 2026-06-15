@@ -1,0 +1,55 @@
+from django.urls import path
+from .views import*
+from django.conf.urls.static import static
+from django.conf import settings
+
+
+urlpatterns = [
+    path('',home,name='home'),
+    path('layout',layout,name='layout'),
+    path('services',services,name='services'),
+    path('courses',courses,name='courses'),
+    path('study',study,name='study'),
+    path('homelogin',homelogin,name='homelogin'),
+    path('contact',contact,name='contact'),
+    path('about',about,name='about'),
+    path('studenthome',studenthome,name='studenthome'),
+    path('reg',reg,name='reg'),
+    path('dashboard',dashboard,name='dashboard'),
+    path('save',save_view,name='save'),
+    path('logcode',logcode,name='logcode'),
+    path('showdata', showdata, name='showdata'),
+    path('updateprofile',updateprofile,name='updateprofile'),
+    path('material',material,name='material'),
+    path('compliant',compliant,name='compliant'),
+    path('feedback',feedback,name='feedback'),
+    path('assign',assign,name='assign'),
+    path('lectures',lectures,name='lectures'), 
+    path('adminzone',adminhome,name='adminzone'),
+    path('uploadstudy',uploadstudy,name='uploadstudy'),
+    path('uploadassign',uploadassign,name='uploadassign'),
+    path('enquiree',enquiree,name='enquiree'),
+    path('viewfeedbacks',viewfeedbacks,name='viewfeedbacks'),
+    path('viewcompliant',viewcompliant,name='viewcompliant'),
+    path('uploadlectures',uploadlectures,name='uploadlectures'),
+    path('notification',notification,name='notification'),
+    path('usmsave',usmsave,name='usmsave'),
+    path('assignsave',assignsave,name='assignsave'),
+    path('Compliantsave/<int:id>',Compliantsave,name='Compliantsave'),
+    path('lecturesave',lecturesave,name='lecturesave'),
+    path('feedsave/<int:id>', feedsave, name='feedsave'),
+    path('enquiresave',enquiresave,name='enquiresave'),
+    path('notisave',notisave,name='notisave'),
+    path('deleteUsm/<int:id>',deleteUsm,name='deleteUsm'),
+    path('deleteuser/<int:id>',deleteuser,name='deleteuser'),
+    path('deleteassign/<int:id>',deleteassign,name='deleteassign'),
+    path('deletelect/<int:id>',deletelect,name='deletelect'),
+    path('updatedata/<int:id>',updatedata,name='updatedata'),
+    path('updateform',updateform,name='updateform'),
+    path('logout',logout,name="logout"),
+    path('updatepro',updatepro,name='updatepro'),
+    path('upsave',upsave,name='upsave'),
+    path('maintain',maintain,name='maintain'),
+    
+
+]+static(settings.MEDIA_URL,document_root=settings.MEDIA_ROOT)#static used to import media

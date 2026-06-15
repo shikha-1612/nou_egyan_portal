@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+{% extends 'studentlayout.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block student %}
+  <h1 class="text-center mt-3" style="color: darkred;">Register Your  Compliant</h1>
+  {% for i in messages %}
+   <div class="alert alert-success" role="alert">
+    {{i}}
+  </div>
+  {% endfor %}
+  {% for i in SHOW %}
+  <form action="{% url 'Compliantsave' i.id %}" class="p-5" method="POST">
+    {% csrf_token %}
+    {% endfor %}
+    <div class="row border bg-light p-5 mt-4">
+      <div class="col-md-12">
+        <p>Enter Subjects *</p>
+        <input type="text" name="subject" placeholder="subject" class="form-control rounded-0 border-dark">
+      </div>
+      <div class="col-md-12 mt-4">
+        <p>Enter Your Compliant*</p>
+        <textarea name="comp" id="" cols="109" rows="2" placeholder="Compliant" class="border-dark"></textarea>
+      </div>
+     
+      <div class="col-md-12 mt-5 p-3 text-center">
+       <button style="background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); color: white;" class="w-25 p-2 border-white rounded-0" >Submit</button>
+      </div>
+
+    </div>
+  </form>
+
+{% endblock %}
+</body>
+</html>

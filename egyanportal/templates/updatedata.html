@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+{% extends 'adminzone.html' %}
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  {% block mainadmin %}
+  <div class="row  m-5 shadow" style="background-color: aliceblue;">
+    <form action="{% url 'updateform' %}" method="POST">
+      {% csrf_token %}
+     
+      <div class="row text-white p-5" style="background:linear-gradient(rgba(0, 0, 0, 0.18),rgba(0,0,0, 0.18)),url(../static/img/bg3.jfif); background-repeat: no-repeat ; background-size: cover; border-radius: 40px;" >
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Enrollment Number<span style="color: red;"> *</span></h6>
+        <input type="text" name="enrollment" id="" value="{{qw.enrollment}}"  class="form-control text-white" placeholder="Enrollment Number" required   style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Name<span style="color: red;"> *</span></h6>
+        <input type="text" name="name" id=""  value="{{qw.name}}" class="form-control " placeholder="Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+    <div class="col-md-6 mt-3">
+      <h6>Enter Your Father's Name<span style="color: red;"> *</span></h6>
+      <input type="text" name="fname"  value="{{qw.fname}}"  id="" class="form-control  " placeholder="Father's Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+    </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Mother's Name<span style="color: red;"> *</span></h6>
+        <input type="text" name="mname" value="{{qw.mname}}" id="" class="form-control text-white" placeholder="Mother's Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3" style="margin-top: 40px;">
+        <h6>Select Gender<span style="color: red;"> *</span></h6>
+       Male &nbsp;<input type="radio" name="gender" value="{{qw.gender}}" id="" required>
+       &nbsp;&nbsp;Female &nbsp;<input type="radio" name="gender" value="{{qw.gender}}" id="" required>
+       &nbsp;&nbsp;Other&nbsp;<input type="radio" name="gender" value="{{qw.gender}}" id="" required>
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Address<span style="color: red;"> *</span></h6>
+       <textarea name="address" value="{{qw.address}}" id="" cols="65" rows="2" class="form-control "  placeholder="Address" style="background-color: transparent; border:1px dashed white; border-radius: 50px;"></textarea>
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Course<span style="color: red;"> *</span></h6>
+        <input type="text" name="course" value="{{qw.course}}"  id="" class="form-control  " placeholder="Course Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Year<span style="color: red;"> *</span></h6>
+      <input type="text" name="year" value="{{qw.year}}" id="" class="form-control " placeholder="Year" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Branch<span style="color: red;"> *</span></h6>
+        <input type="text" name="branch" value="{{qw.branch}}" id="" class="form-control"   placeholder="Branch Name" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Contact Number<span style="color: red;"> *</span></h6>
+        <input type="number" name="mobile" value="{{qw.mobile}}" id="" class="form-control " placeholder=" Contact Number" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Email Address<span style="color: red;"> *</span></h6>
+        <input type="email" name="email" value="{{qw.email}}" id="" class="form-control  " placeholder="Email Id " required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 mt-3">
+        <h6>Enter Your Password<span style="color: red;"> *</span></h6>
+        <input type="password" name="password" value="{{qw.password}}" id="" class="form-control  " placeholder="Password" required style="background-color: transparent; border:1px dashed white; border-radius: 50px;">
+      </div>
+      <div class="col-md-6 my-5 " style="margin-left: 270px; margin-top: 20px;">
+        <center>
+          <input type="submit" class="btn w-100 mx-auto"  style="background-color:darkred; color: white;">
+        </center>
+      
+      </div>
+     </div>
+     
+    </form>
+  </div>
+{% endblock %}
+</body>
+</html>

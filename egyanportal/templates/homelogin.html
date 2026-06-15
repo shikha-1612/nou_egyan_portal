@@ -1,0 +1,82 @@
+{% extends 'layout.html' %}
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %} Login{% endblock %}</title>
+</head>
+<body>
+ {% block main %}
+   <div class="row text-center">
+    <div class="col-sm-12 ab py-5 my-auto" style="background-image:linear-gradient(rgba(66, 62, 62, 0.5),rgba(66, 62, 62, 0.5)),url(../static/img/bg2.jpeg); background-repeat: no-repeat; background-size: cover;">
+    <p>
+      <h1 class="text-white" style="margin-top:50px; margin-left: 50px;">LOGIN HERE</h1>
+      <h6 style="margin-left: 52px; margin-top: 15px;" class="text-white">
+     <a href="" style="text-decoration: none;color:gold;" class="mb-5">Login</a>&nbsp;/
+     <a href="" style="text-decoration: none;color: white;"class="mb-5">Home</a>
+      </h6>
+    </p>
+    
+    </div>
+  </div>
+  <div class="row" >
+    <div class="col-sm-4"></div>
+    <div class="col-sm-4 shadow-lg m-5">
+      <form action="{% url 'logcode' %}" method="POST">
+       {% csrf_token %}
+        <div class="text-center my-2 p-2">
+          <img src="../static/img/logo1.png" alt="" class="w-50">
+        </div>
+        <!-- Email input -->
+        <div data-mdb-input-init class="form-outline mb-4 mt-4">
+          <input type="email" name="userid" class="form-control rounded-0" placeholder="Email Address" />
+           
+        </div>
+      
+        <!-- Password input -->
+        <div data-mdb-input-init class="form-outline mb-4" >
+          <input type="password" name="password" id="form2Example2" class="form-control rounded-0" placeholder="Password" />
+        </div>
+        <div data-mdb-input-init class="form-outline mb-4" >
+          <select name="usertype" id="" class="form-control rounded-0">
+            <option value="">----Select Usertype----</option>
+            <option value="student">Student</option>
+            <option value="admin">Admin</option>
+          </select>
+          
+        </div>
+      
+        <!-- 2 column grid layout for inline styling -->
+        <div class="row mb-4">
+          <div class="col d-flex justify-content-center">
+            <!-- Checkbox -->
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="" id="form2Example31" checked />
+              <label class="form-check-label" for="form2Example31"> Remember me </label>
+            </div>
+          </div>
+      
+         
+        </div>
+      
+        <!-- Submit button -->
+        <center>
+           <input type="Submit" value="Submit" class="w-50 rounded p-2" style="
+            background:linear-gradient(90deg,rgb(146, 1, 1), rgb(172, 0, 0),gold); color: white; border: 1px solid white;" >
+        </center>
+       
+      
+        <!-- Register buttons -->
+        <div class="text-center">
+          <p>Not a member? <a href="{% url 'reg' %}">Register</a></p>
+        </div>
+      </form>
+    </div>
+    <div class="col-sm-4"></div>
+  
+  </div>
+  {% endblock %}
+</body>
+</html>
